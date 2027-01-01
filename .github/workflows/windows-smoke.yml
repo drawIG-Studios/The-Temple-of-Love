@@ -1,0 +1,30 @@
+name: Test Windows release
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: windows-latest
+    timeout-minutes: 9
+    steps:
+      - name: Verify the download and run the packaged EXE
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          gh release download v1.3 --repo $env:REPO --pattern The-Temple-of-Love.zip
+          if ($LASTEXITCODE -ne 0) { throw 'Release download failed' }
+          $digest = (Get-FileHash -Algorithm SHA256 The-Temple-of-Love.zip).Hash
+          if ($digest -ne 'b3b021b004bc0a6864c79d1ccc01a57bbd7a67d99938a5e305a69069ecdace2a') { throw 'Unexpected ZIP checksum' }
+          Expand-Archive -Path The-Temple-of-Love.zip -DestinationPath game
+          Set-Location game
+          $game = Start-Process -FilePath '.\The Temple of Love.exe' -ArgumentList '--headless --fixed-fps 24 --log-file verify.log -- verify' -PassThru
+          if (-not $game.WaitForExit(300000)) { throw 'Test timed out' }
+          $log = Get-Content -Raw verify.log
+          Write-Output $log
+          if ($game.ExitCode -ne 0 -or $log -notmatch 'Verified 30 bosses and 10 guardians' -or $log -match 'SCRIPT ERROR|ERROR:') {
+            throw 'The Windows playtest failed verification'
+          }

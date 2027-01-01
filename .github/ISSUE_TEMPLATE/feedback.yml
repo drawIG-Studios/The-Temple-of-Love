@@ -1,0 +1,16 @@
+name: Player feedback
+description: Suggest a change to the story, combat, controls, graphics or accessibility
+title: "[Feedback] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Version and area
+      placeholder: "1.3, Gate 1, the first shrine"
+  - type: textarea
+    id: feedback
+    attributes:
+      label: What would make this part of the game better?
+      description: Describe what happened, what you wanted to do and what would help. Remove personal information from any screenshots or files.
+    validations:
+      required: true

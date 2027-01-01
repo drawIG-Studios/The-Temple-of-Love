@@ -1,0 +1,40 @@
+name: Import verified Windows releases
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Retrieve the four original public archives and verify the hashes
+        run: |
+          set -euo pipefail
+          for tag in v1.0 v1.1 v1.2 v1.3; do
+            mkdir -p "$tag"
+            for file in The-Temple-of-Love.zip The-Temple-of-Love.zip.sha256; do
+              curl --silent --show-error --fail --location --retry 3 --output "$tag/$file" "https://github.com/drawIG-Studios/games/releases/download/$tag/$file"
+            done
+            (cd "$tag" && sha256sum -c The-Temple-of-Love.zip.sha256 && unzip -tq The-Temple-of-Love.zip)
+          done
+          sha256sum -c SHA256SUMS
+      - name: Publish the original files with distribution notes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for tag in v1.0 v1.1 v1.2 v1.3; do
+            if gh release view "$tag" >/dev/null 2>&1; then
+              echo "Leaving existing $tag untouched"
+              continue
+            fi
+            latest=false
+            if [[ "$tag" == v1.3 ]]; then latest=true; fi
+            title=$(sed -n '1s/^# //p' "notes/$tag.md")
+            gh release create "$tag" "$tag/The-Temple-of-Love.zip" "$tag/The-Temple-of-Love.zip.sha256" --target "$GITHUB_SHA" --title "$title" --notes-file "notes/$tag.md" --latest="$latest"
+          done

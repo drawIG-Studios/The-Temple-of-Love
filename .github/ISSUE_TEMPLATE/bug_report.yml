@@ -1,0 +1,23 @@
+name: Game bug
+description: Report a reproducible issue in a playtest build
+title: "[Game] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Build, gate and encounter
+      placeholder: "1.0, Gate 1, Frost Warden"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What happened and how can we reproduce it?
+      description: Include what you expected and whether it happens on a new save.
+    validations:
+      required: true
+  - type: textarea
+    id: device
+    attributes:
+      label: PC and graphics settings
+      description: Include Windows version, CPU, GPU, preset, resolution and frame limit. Remove personal information from screenshots.

@@ -1,0 +1,138 @@
+THE TEMPLE OF LOVE   /   CREDITS
+
+drawIG Studios
+Aadarsh Pandey   /   Director, Founder and Developer
+
+Aadarsh started with a game in a browser. More than ten builds later,
+he was still testing it on his laptop. He wanted players to see the
+temple across the lake, even on a machine like his. That goal shaped
+drawIG Studios.
+
+THE RIVER REMEMBERS   /   Original instrumental score
+01   Fare for the River        Main theme
+02   The Thirteenth Bell       Gate bosses
+03   Salt in the Tea           Homecoming and credits
+
+© 2027 drawIG Studios / Aadarsh Pandey, to the extent of protectable
+original human contributions. Third-party materials remain subject to
+their own licenses. This notice makes no exclusive claim to AI output.
+Music, Sera's English performance and additional effects generated using
+OpenAI Sound. Game development, text and audio editing assisted by AI.
+
+Engine   Godot Engine 4.4.1, MIT. See notices.
+https://godotengine.org/license/
+
+Leo uses a Ready Player Me male avatar from the Babylon.js sample collection.
+https://github.com/BabylonJS/Assets/blob/master/mixamo/Characters/rpm.glb
+https://readyplayer.me/
+The archaeological outfit, accessories, combat animations, magic effects,
+journal, story and additional sound effects were made for this game.
+For private playtesting. Confirm applicable avatar and asset licenses before
+redistribution or commercial use.
+
+Maya, the Vanguard and the king use Adobe Mixamo models adapted
+for this game. The combat poses and timing are driven by the game.
+Castle Guard and Peasant Girl via SimonDev
+https://github.com/simondevyoutube/Quick_3D_RPG/tree/main/resources
+Vanguard via three.js
+https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf
+Goblin via Babylon.js
+https://github.com/BabylonJS/Assets/tree/master/mixamo
+https://www.mixamo.com/
+
+Models adapted for this game under CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+Scale, materials and movement adapted for real-time combat.
+FLAME BULL // The Infernal Beast by 6 (https://sketchfab.com/Atahan3D)
+https://sketchfab.com/3d-models/flame-bull-the-infernal-beast-0f6ac3ada7e648c7b727ba22c67bb684
+Pliosaur by Spinnee (https://sketchfab.com/Spinnee)
+https://sketchfab.com/3d-models/pliosaur-d90f30fd8ae9488ba8186a4572c9cf4f
+
+Environment textures and panorama from Poly Haven, CC0
+https://polyhaven.com/a/qwantani_dawn
+https://polyhaven.com/a/stone_tiles_03
+https://polyhaven.com/a/cobblestone_floor_08
+https://polyhaven.com/a/rocky_terrain_02
+
+High Kick and Two Coins by Delapouite. Additional icons by Lorc.
+Glyphs recolored and backgrounds removed. CC BY 3.0
+https://game-icons.net/
+https://creativecommons.org/licenses/by/3.0/
+
+Fonts   Cinzel and Barlow Condensed. SIL Open Font License. See notices.
+Menu artwork created for the earlier Paradise King prototype.
+Additional creatures from Grab3D via oosawak/cc0-monsters, CC0.
+Models adapted for real-time use in the game.
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/baby-dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/brachiosaurus/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/cartoon-dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/chinese-dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/crystal-dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/gargoyle/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/griffin/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/horror-monster/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/hydra/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/kitsune-fox/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/kraken/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/low-poly-dragon/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/low-poly-t-rex/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/low-poly-unicorn/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/mammoth/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/mimic-chest/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/phoenix/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/pterodactyl/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/realistic-t-rex/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/sabertooth-tiger/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/spinosaurus/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/spirit-stag/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/stegosaurus/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/stone-golem/rigged/stone-golem-rigged.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/stylized-zombie/rigged/stylized-zombie-rigged.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/t-rex/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/triceratops/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/unicorn/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/velociraptor/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/werewolf/rigged/werewolf-rigged.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/wyvern/preview.glb
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/yeti/rigged/yeti-rigged.glb
+
+Skeleton Warrior, Minion, Rogue and Mage by Kay Lousberg, CC0
+https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Skeletons-1.0
+Dragon head, Grab3D via oosawak/cc0-monsters, CC0
+https://raw.githubusercontent.com/oosawak/cc0-monsters/main/files/grab3d/dragon-head/preview.glb
+
+THE LAST FERRY
+
+Additional environmental models and textures adapted from Poly Haven (CC0)
+https://polyhaven.com/a/coastal_cliff_02
+https://polyhaven.com/a/grass_medium_01
+https://polyhaven.com/a/fern_02
+https://polyhaven.com/a/rock_moss_set_01
+https://polyhaven.com/a/fir_tree_01
+https://polyhaven.com/a/tree_small_02
+https://polyhaven.com/a/jacaranda_tree
+
+Original score and lakeside ambience generated with OpenAI Sound.
+Additional editing, looping, spatial effects and adaptive mixing for this game.
+English and Spanish dialogue synthesized with Microsoft neural voices via
+edge-tts. Leo uses Brian and Alvaro, Maya uses Ava and Elvira, and the king
+uses Thomas and Jorge. The guardian cast uses additional regional voices.
+These are synthetic performances. Review the applicable voice service and
+model terms before distribution outside private playtesting.
+
+REFLECTIONS
+
+Additional environment models, sky and material maps adapted from
+Poly Haven (CC0). Leaf opacity maps come from the corresponding plant sets.
+https://polyhaven.com/a/kloppenheim_06_puresky
+https://polyhaven.com/a/grey_stone_path
+https://polyhaven.com/a/medieval_wood
+https://polyhaven.com/a/mossy_cobblestone
+https://polyhaven.com/a/mossy_stone_wall
+https://polyhaven.com/a/grey_roof_tiles_02
+https://polyhaven.com/a/fabric_leather_02
+https://polyhaven.com/a/flower_gazania
+https://polyhaven.com/a/shrub_03
+https://polyhaven.com/a/wooden_lantern_01
+https://polyhaven.com/a/barrel_03
